@@ -1,5 +1,5 @@
 import React from "react";
-import about from "../assets/about.jpeg";
+import about from "../assets/about.avif";
 import { ABOUT } from "../constants";
 import { motion } from "framer-motion";
 

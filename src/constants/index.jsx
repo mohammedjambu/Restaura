@@ -1,17 +1,17 @@
-import dish1 from "../assets/dish1.jpeg";
-import dish2 from "../assets/dish2.jpeg";
-import dish3 from "../assets/dish3.jpeg";
-import dish4 from "../assets/dish4.jpeg";
-import dish5 from "../assets/dish5.jpeg";
-import dish6 from "../assets/dish6.jpeg";
-import dish7 from "../assets/dish7.jpeg";
-import dish8 from "../assets/dish8.jpeg";
-import dish9 from "../assets/dish9.jpeg";
-import dish10 from "../assets/dish10.jpeg";
+import dish1 from "../assets/dish1.avif";
+import dish2 from "../assets/dish2.avif";
+import dish3 from "../assets/dish3.avif";
+import dish4 from "../assets/dish4.avif";
+import dish5 from "../assets/dish5.avif";
+import dish6 from "../assets/dish6.avif";
+import dish7 from "../assets/dish7.avif";
+import dish8 from "../assets/dish8.avif";
+import dish9 from "../assets/dish9.avif";
+import dish10 from "../assets/dish10.avif";
 
-import italian from "../assets/italian.jpeg";
-import japanese from "../assets/japanese.jpeg";
-import indian from "../assets/indian.jpeg";
+import italian from "../assets/italian.avif";
+import japanese from "../assets/japanese.avif";
+import indian from "../assets/indian.avif";
 
 import { FaXTwitter, FaFacebook, FaInstagram } from "react-icons/fa6";
 

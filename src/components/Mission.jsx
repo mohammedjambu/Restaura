@@ -1,6 +1,6 @@
 import React from "react";
-import missionImg from "../assets/mission.jpeg";
-import mission from "../assets/mission.mp4";
+import missionImg from "../assets/mission.avif";
+import mission from "../assets/mission.webm";
 import { MISSION } from "../constants";
 import { motion } from "framer-motion";
 
@@ -22,7 +22,7 @@ const Mission = () => {
             viewport={{ once: true }}
             transition={{ duration: 1 }}
           >
-            <source src={mission} type="video/mp4" />
+            <source src={mission} type="video/webm" />
           </motion.video>
           <motion.div
             className="absolute h-full w-full rounded-3xl bg-black/40"
